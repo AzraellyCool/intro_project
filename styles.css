@@ -1,0 +1,364 @@
+
+/*---- GENERAL ----*/
+body{
+    margin:0px;
+}
+
+header{
+    margin-bottom: 15px;
+    padding: 7px 1%;
+    background-image: url('images/wahyu-setyanto-5lcBJ5xUTUA-unsplash.jpg');
+    background-size: 80%;
+    box-shadow: 5px 5px 5px #901414;
+}
+
+header button{
+
+    font-size: 1.3em;
+    padding: 2%;
+    width: 160px;
+    font-family: "Pangolin", cursive;
+    color:#901414;
+    border: dashed 3px #683e07;
+    border-radius: 10px;
+    margin: 1% auto;
+    background-color: rgb(246, 255, 143);
+}
+
+#header_nav{
+    background-color:  #901414;
+    text-align: center;
+    width: 60%;
+    margin: 0% auto 0%;
+    border-radius: 10px;
+    
+}
+
+
+
+/*---- MAIN ----*/
+
+#main{
+    background-color: rgb(150, 216, 83);
+    margin: 3em auto 1em;
+    width: 40%;
+    height: 540px;
+    border-radius: 10px;
+    padding:1.5%;
+    border:rgb(255, 252, 215) solid 8px;
+    box-shadow: 10px 10px 10px #901414;
+    
+}
+
+#article_m{
+    margin:0px 2%;
+    height: 460px;
+    background-color: rgb(255, 223, 180);
+    border:#683e07 solid 2px;
+    border-radius: 10px;
+}
+#main_buttons{
+    float:left;
+    background-color: rgb(180, 19, 19);
+    height:90%;
+    width: 160px;
+    padding:3%;
+    margin-left: 2%;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+#main_buttons button{
+    background-color: rgb(246, 255, 143);
+    border: #683e07 dashed 2px;
+    margin: 6% auto;
+    height: 50%;
+    width: 160px;
+    border-radius: 10px;
+
+    font-size: 1.3em;
+    font-family: "Pangolin", cursive;
+    color:#901414;
+    padding: 6.5%;
+}
+
+#main_banner{
+    float: left;
+    margin: 1.5%;
+    padding: 1.5;
+    border:#901414 dotted 5px;
+}
+
+#main_banner img{
+    width: 320px;
+    height:120px;
+    
+}
+
+#main_home{
+    display: inline-block;
+    padding:1.5%;
+    margin: 1.5% 1.5% 0px 1.5%;
+    width: 55%;
+    height: 220px;
+    border-radius: 10px;
+    background-color: chocolate;
+    border: #901414 solid 5px;
+
+    text-align: center;
+    font-size: 1.2em;
+    color: rgb(255, 223, 180);
+
+}
+
+#main_home_sect{
+    margin-top: 5%;
+    padding: 2.5%;
+}
+
+#main_free_space{
+    background-color: chocolate;
+    padding: 2.3%;
+    font-family: "Pangolin", cursive;
+    color: rgb(255, 223, 180);
+}
+
+
+#body_main{
+    background-image: url(images/seamless-backdrop-check-pattern-fabric2.png);
+    background-repeat: repeat;
+}
+
+#welcome{
+    font-family: "Pangolin", cursive;
+    font-size: 1.6em;
+    letter-spacing: 2px;
+    color: rgb(255, 252, 215);
+    text-shadow: 1px 1px 1px#683e07; 
+}
+
+#name{
+    color: rgb(255, 223, 180);
+    margin: 1.5%;
+    height: 54%;
+    padding: 3.2%;
+    float: left;
+    width: 30%;
+    background-color: rgb(180, 19, 19);
+    border-radius: 10px;
+    
+}
+
+#name_text{
+    background-color: rgb(180, 19, 19);
+    border: rgb(255, 223, 180) 2px dashed;
+    padding: 8.2%;
+}
+#hello{
+    font-size: 1.5em;
+}
+
+
+/* --- ABOUT ---*/
+#about_body{
+    background-image: url('images/checks-938700_640.jpg');
+}
+
+#faq{
+    margin: 0% auto 0%;
+    padding: 0.5em 0.5em 0px;
+    width:59%;
+    background-color: chocolate;
+    border: solid 8px #901414;
+    border-bottom: dashed 4px #683e07;;
+    clear:both;
+    border-radius: 10px 10px 0px 0px;
+    color: rgb(255, 223, 180);
+    
+}
+
+#faq h2{
+    padding: 0px 1em 0px;
+    font-size: 1.8em;
+    font-family: "Pangolin", cursive;
+
+}
+#q_container{
+    background-color:rgb(150, 216, 83);
+    width:59%;
+    margin: 0% auto 3%;
+    padding:0.5em;
+    border-radius: 0px 0px 10px 10px;
+    border: solid 8px #901414;
+    border-top: 0cm;
+    
+}
+
+.q{
+    margin: 1.5% 16.5% auto;
+    width: 75%;
+    padding: 15px;
+    background-color: rgb(180, 19, 19);
+    border-radius: 10px;
+    font-family: "Pangolin", cursive;
+    color:rgb(255, 223, 180);
+}
+
+#about_me{
+    
+    background-color: #901414;
+    float: left;
+    padding: 1.5%;
+    width:100px;
+    height: 800px;
+    margin:20px 35px 0% 5px;
+    border-radius: 10px;
+    color: rgb(255, 223, 180);
+}
+
+#about_me p{
+    font-size: 14px;
+    text-align: center;
+}
+
+#about_me h2{
+    text-align: center;
+}
+
+#about_me img{
+    margin: auto;
+    height:96px;
+    width:98px;
+}
+
+#about_me section{
+    font-family: "Pangolin", cursive;
+    background-color: rgb(246, 255, 143);
+    padding: 2%;
+    border-radius: 10px;
+    color:#901414;
+}
+
+#break{
+    margin: 0%;
+    padding: px;
+    clear:both;
+}
+
+
+/* --- ME MANUAL ---*/
+#manual_main{
+    width: 60%;    
+    height: 100%;
+    margin: auto;
+}
+
+
+
+#m_div_container{
+    width: 100%;
+    padding:2.6%;
+    border: #901414 solid 8px;
+    border-top: 0px;
+    background-color: rgb(180, 19, 19);
+    border-radius: 0px 10px 10px 10px;
+    margin-bottom: 50px;
+    
+}
+
+.manual_div1{
+    border-radius: 10px;
+    background-color: rgb(246, 255, 143);
+    height: 100%;
+    width: 33%;
+    padding-bottom: 3%;
+    text-align: center;
+    display:inline-block;
+    margin: 0 auto;
+    font-family: "Pangolin", cursive;
+}
+
+.manual_div1 ul li{
+    text-align: left;
+    margin: 5%;
+    list-style-type: none;
+    padding:0px 0 0px 34px;
+    background-image: url('images/heart-apple-flat.png');
+    background-size: 30px;
+    background-repeat: no-repeat;
+    
+}
+
+.manual_div1 ul{
+    height: 90%;
+}
+
+#m_contact ul li{
+    list-style-type: none;
+    padding:9px 0 0px 34px;
+    background-image: url('images/heart-apple-flat.png');
+    background-size: 30px;
+    background-repeat: no-repeat;
+    font-size: 1.1em;
+}
+.manual_div2{
+    border-radius: 10px;
+    background-color: rgb(246, 255, 143);
+    height: 20%;
+    width: 96%;
+    text-align: center;
+    padding:2.5%;
+    margin: 2% auto;
+    font-family: "Pangolin", cursive;
+}
+
+#m_intro{
+    
+    border:#901414 8px solid;
+    border-bottom: #901414 dashed 5px;
+    font-size: 1em;
+    width: fit-content;
+    padding:10px 2.5% 0px;
+    background-color: chocolate;
+    border-radius: 10px 10px 0px 0px;
+    color:rgb(255, 223, 180);
+    margin-top: 50px;
+    font-family: "Pangolin", cursive;
+    
+}
+
+.m_div_text{
+    text-align: left;
+    font-family: "Pangolin", cursive;
+}
+
+#m_intro_p{
+    background-color:  rgb(246, 255, 143);
+    text-align: left;
+    border-radius: 10px;
+    height: 30%;
+    width: 96%;
+    padding:2.5%;
+    margin: 0px auto 2.5% auto;
+    font-family: "Pangolin", cursive;
+
+}
+
+#m_contact{
+    background-color:  rgb(246, 255, 143);
+    padding:1%;
+    border-radius: 10px;
+    font-family: "Pangolin", cursive;
+}
+
+#m_contact ul{
+    margin-left: 0%;
+}
+#m_contact ul li{
+    font-size: 1.1em;
+}
+
+#body_manual{
+    color: #683e07;
+    background-image: url('images/flat-lay-tie-dye-fabric.jpg');
+}
